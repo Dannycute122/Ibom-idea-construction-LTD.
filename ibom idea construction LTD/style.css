@@ -1,0 +1,46 @@
+
+
+        <section style="margin-top:18px">
+          <h3 style="margin:0 0 8px">Meet a few team members</h3>
+          <div class="team">
+            <div class="member"><div class="avatar">AK</div><div class="mmeta">Alex K.<small>Founder & MD</small></div></div>
+            <div class="member"><div class="avatar">EM</div><div class="mmeta">Ene M.<small>Head of Engineering</small></div></div>
+            <div class="member"><div class="avatar">UI</div><div class="mmeta">Udo I.<small>Project Manager</small></div></div>
+            <div class="member"><div class="avatar">RO</div><div class="mmeta">Rita O.<small>Head of Procurement</small></div></div>
+          </div>
+        </section>
+
+      </div>
+
+      <!-- Right column: Quick facts -->
+      <aside style="min-width:280px;align-self:start">
+        <div class="card" style="position:sticky;top:30px">
+          <h4 style="margin-top:0">Quick facts</h4>
+          <p class="muted" style="margin:6px 0"><strong>Founded:</strong> 2015</p>
+          <p class="muted" style="margin:6px 0"><strong>Headquarters:</strong> Uyo, Akwa Ibom</p>
+          <p class="muted" style="margin:6px 0"><strong>Projects:</strong> Residential • Commercial • Public works</p>
+          <p class="muted" style="margin:6px 0"><strong>Contact:</strong> +234 800 000 0000</p>
+        </div>
+      </aside>
+    </header>
+
+    <section id="services" style="margin-top:26px">
+      <h3 style="margin:0 0 10px">What we do</h3>
+      <div class="grid3">
+        <div class="card"><h4>Design & Build</h4><p class="muted">End-to-end delivery from concept design to turnkey construction.</p></div>
+        <div class="card"><h4>Renovation</h4><p class="muted">Adaptive reuse and upgrades that extend building life and improve performance.</p></div>
+        <div class="card"><h4>Consulting</h4><p class="muted">Project planning, site supervision and regulatory compliance services.</p></div>
+      </div>
+    </section>
+
+    <section id="contact" style="margin-top:26px">
+      <div class="card">
+        <h3 style="margin:0 0 8px">Get in touch</h3>
+        <p class="muted" style="margin:0 0 12px">Want a quote or have a project in mind? Send us a message and our team will reply within 48 hours.</p>
+        <form onsubmit="event.preventDefault();alert('Thanks — contact form disabled in demo.');" style="display:grid;gap:10px">
+          <input type="text" name="name" placeholder="Your name" class="form-input" required>
+          <input type="email" name="email" placeholder="Email" class="form-input" required>
+          <textarea name="message" rows="4" placeholder="Tell us about the project" class="form-input" required></textarea>
+          <div style="display:flex;gap:8px">
+            <button class="btn btn-primary" type="submit">Send Message</button>
+           
